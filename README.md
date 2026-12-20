@@ -2,8 +2,7 @@ ENG:
 # Alien vs. Predator for PS Vita
 
 An unofficial, free, and non-commercial port: uses the FinalBurn Neo (libretro) core
-with a native PS Vita frontend. Made with ♥ by Snook
-
+with a native PS Vita frontend. Made with ♥
 **The ROM is not included and is not provided.** This project is not affiliated with Capcom
 or 20th Century Studios; names, logos, and trademarks belong to their respective owners.
 
@@ -70,7 +69,7 @@ ITA:
 # Alien vs. Predator per PS Vita
 
 Port non ufficiale, gratuito e non commerciale: core FinalBurn Neo (libretro)
-con un frontend nativo per PS Vita. Made with ♥ by Snook
+con un frontend nativo per PS Vita. Made with ♥
 
 **La ROM non è inclusa e non viene fornita.** Progetto non affiliato a Capcom
 o 20th Century Studios; nomi, logo e marchi appartengono ai rispettivi proprietari.
