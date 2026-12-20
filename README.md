@@ -1,5 +1,5 @@
 ENG:
-# Alien vs. Predator (CPS-2) for PS Vita
+# Alien vs. Predator for PS Vita
 
 An unofficial, free, and non-commercial port: uses the FinalBurn Neo (libretro) core
 with a native PS Vita frontend. Made with ♥ by Snook
@@ -67,7 +67,7 @@ and the Noto Sans and Noto Sans CJK fonts).
 ----------------------
 
 ITA:
-# Alien vs. Predator (CPS-2) per PS Vita
+# Alien vs. Predator per PS Vita
 
 Port non ufficiale, gratuito e non commerciale: core FinalBurn Neo (libretro)
 con un frontend nativo per PS Vita. Made with ♥ by Snook
